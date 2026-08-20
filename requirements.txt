@@ -1,0 +1,20 @@
+# ===== ỌRỌ̀ — Yoruba-English Voice Translation Pipeline =====
+# Core Framework
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+python-multipart==0.0.20
+python-dotenv==1.1.0
+pydantic==2.11.3
+pydantic-settings==2.9.1
+
+# Testing
+pytest==8.3.5
+pytest-asyncio==0.25.3
+httpx==0.28.1
+
+# Utilities
+aiofiles==24.1.0
+prometheus-fastapi-instrumentator
+
+# Cloud APIs
+openai==1.65.2

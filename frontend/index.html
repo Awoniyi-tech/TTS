@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ỌRỌ̀ — A Cloud-Native Voice AI Agent for Nigerian e-commerce.">
+    <title>ỌRỌ̀ — Voice Agent</title>
+    <link rel="stylesheet" href="/static/index.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗣️</text></svg>">
+</head>
+<body>
+    <div class="app-container">
+
+        <!-- ═══ Header ═══ -->
+        <header class="app-header fade-in">
+            <h1 class="app-logo">
+                <span class="text-gradient">ỌRỌ̀</span>
+            </h1>
+            <p class="app-subtitle">
+                Nigerian E-Commerce Voice Assistant
+            </p>
+            <div class="app-badge">
+                <span class="dot"></span>
+                Powered by Telnyx Voice AI
+            </div>
+        </header>
+
+        <!-- ═══ Main Grid ═══ -->
+        <div class="main-grid slide-up stagger-3" style="display: flex; justify-content: center; margin-top: 40px;">
+            <div class="card" style="max-width: 600px; text-align: center; padding: 40px;">
+                <div class="card-title" style="justify-content: center; font-size: 24px; margin-bottom: 20px;">
+                    <span class="icon">🎙️</span>
+                    Talk to ỌRỌ̀
+                </div>
+                <p style="color: #a1a1aa; line-height: 1.6; margin-bottom: 30px;">
+                    Click the button below to start a live WebRTC call with the ỌRỌ̀ Voice Assistant. 
+                    The assistant is dynamically injected with real-time market context (delivery times, promotions, etc.) directly from our Webhook backend.
+                </p>
+                
+                <!-- Telnyx WebRTC Widget Container -->
+                <div id="telnyx-widget-container" style="min-height: 80px; display: flex; justify-content: center; align-items: center;">
+                    <!-- The Telnyx script will inject the call button here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══ Footer ═══ -->
+        <footer class="app-footer" style="margin-top: 80px;">
+            <p>
+                ỌRỌ̀ — Context Webhook Backend
+            </p>
+            <p style="margin-top: 4px;">
+                Dynamic E-commerce Voice AI
+            </p>
+        </footer>
+    </div>
+
+    <!-- Telnyx WebRTC Script -->
+    <!-- Replace 'YOUR_ASSISTANT_ID' with the actual ID from the Telnyx Portal once created -->
+    <script 
+        src="https://unpkg.com/@telnyx/webrtc/dist/telnyx.webrtc.js" 
+        data-assistant-id="YOUR_ASSISTANT_ID" 
+        data-container-id="telnyx-widget-container">
+    </script>
+</body>
+</html>

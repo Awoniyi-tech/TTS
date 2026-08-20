@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount models cache so we don't re-download 5GB of models on every restart
+      - models_cache:/app/models_cache
+      # Mount output audio to persist generated files
+      - output_audio:/app/output_audio
+    environment:
+      - DEBUG=False
+      # - GEMINI_API_KEY=your_key_here
+      # - OPENAI_API_KEY=your_key_here
+    restart: unless-stopped
+
+volumes:
+  models_cache:
+  output_audio:
